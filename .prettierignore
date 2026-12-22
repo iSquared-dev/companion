@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+dist-spatial-panel/
+android/
+ios/
+native/
+modules/*/native/build/
+uniwind-types.d.ts
+spatial-panel/
+package-lock.json
